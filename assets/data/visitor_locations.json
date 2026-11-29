@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 734
+      "count": 735
     },
     {
       "country": "TW",
@@ -10,11 +10,11 @@
     },
     {
       "country": "SG",
-      "count": 31
+      "count": 35
     },
     {
       "country": "JP",
-      "count": 29
+      "count": 30
     },
     {
       "country": "HK",
@@ -180,7 +180,7 @@
       "region": "",
       "latitude": 1.28967,
       "longitude": 103.85007,
-      "count": 24
+      "count": 28
     },
     {
       "country": "JP",
@@ -244,7 +244,7 @@
       "region": "Oregon",
       "latitude": 45.83986,
       "longitude": -119.70058,
-      "count": 7
+      "count": 8
     },
     {
       "country": "JP",
@@ -252,7 +252,7 @@
       "region": "Tokyo",
       "latitude": 35.6769,
       "longitude": 139.652,
-      "count": 5
+      "count": 6
     },
     {
       "country": "US",
