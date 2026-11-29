@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 732
+      "count": 734
     },
     {
       "country": "TW",
@@ -140,7 +140,7 @@
       "region": "Virginia",
       "latitude": 36.66764,
       "longitude": -78.3875,
-      "count": 54
+      "count": 55
     },
     {
       "country": "US",
@@ -220,7 +220,7 @@
       "region": "Virginia",
       "latitude": 39.04372,
       "longitude": -77.48749,
-      "count": 10
+      "count": 11
     },
     {
       "country": "US",
