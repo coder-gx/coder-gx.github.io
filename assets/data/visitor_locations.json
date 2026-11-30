@@ -2,11 +2,11 @@
   "countries": [
     {
       "country": "US",
-      "count": 735
+      "count": 736
     },
     {
       "country": "TW",
-      "count": 126
+      "count": 127
     },
     {
       "country": "SG",
@@ -84,7 +84,7 @@
       "region": "Taiwan",
       "latitude": 25.05306,
       "longitude": 121.52639,
-      "count": 88
+      "count": 89
     },
     {
       "country": "US",
@@ -128,18 +128,18 @@
     },
     {
       "country": "US",
-      "city": "Chicago",
-      "region": "Illinois",
-      "latitude": 41.85003,
-      "longitude": -87.65005,
-      "count": 55
-    },
-    {
-      "country": "US",
       "city": "Boydton",
       "region": "Virginia",
       "latitude": 36.66764,
       "longitude": -78.3875,
+      "count": 56
+    },
+    {
+      "country": "US",
+      "city": "Chicago",
+      "region": "Illinois",
+      "latitude": 41.85003,
+      "longitude": -87.65005,
       "count": 55
     },
     {
