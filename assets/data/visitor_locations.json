@@ -2,11 +2,11 @@
   "countries": [
     {
       "country": "US",
-      "count": 736
+      "count": 737
     },
     {
       "country": "TW",
-      "count": 127
+      "count": 130
     },
     {
       "country": "SG",
@@ -49,6 +49,10 @@
       "count": 1
     },
     {
+      "country": "NL",
+      "count": 1
+    },
+    {
       "country": "KZ",
       "count": 1
     },
@@ -84,7 +88,7 @@
       "region": "Taiwan",
       "latitude": 25.05306,
       "longitude": 121.52639,
-      "count": 89
+      "count": 92
     },
     {
       "country": "US",
@@ -128,19 +132,19 @@
     },
     {
       "country": "US",
+      "city": "Chicago",
+      "region": "Illinois",
+      "latitude": 41.85003,
+      "longitude": -87.65005,
+      "count": 56
+    },
+    {
+      "country": "US",
       "city": "Boydton",
       "region": "Virginia",
       "latitude": 36.66764,
       "longitude": -78.3875,
       "count": 56
-    },
-    {
-      "country": "US",
-      "city": "Chicago",
-      "region": "Illinois",
-      "latitude": 41.85003,
-      "longitude": -87.65005,
-      "count": 55
     },
     {
       "country": "US",
@@ -628,6 +632,14 @@
       "region": "Bogota D.C.",
       "latitude": 4.60971,
       "longitude": -74.08175,
+      "count": 1
+    },
+    {
+      "country": "NL",
+      "city": "Amsterdam",
+      "region": "North Holland",
+      "latitude": 52.37403,
+      "longitude": 4.88969,
       "count": 1
     }
   ]
