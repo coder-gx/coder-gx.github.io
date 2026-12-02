@@ -2,11 +2,11 @@
   "countries": [
     {
       "country": "US",
-      "count": 737
+      "count": 738
     },
     {
       "country": "TW",
-      "count": 130
+      "count": 131
     },
     {
       "country": "SG",
@@ -120,7 +120,7 @@
       "region": "Arizona",
       "latitude": 33.44838,
       "longitude": -112.07404,
-      "count": 72
+      "count": 73
     },
     {
       "country": "US",
@@ -176,7 +176,7 @@
       "region": "Taipei",
       "latitude": 25.01427,
       "longitude": 121.46719,
-      "count": 37
+      "count": 38
     },
     {
       "country": "SG",
