@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 738
+      "count": 742
     },
     {
       "country": "TW",
@@ -120,7 +120,7 @@
       "region": "Arizona",
       "latitude": 33.44838,
       "longitude": -112.07404,
-      "count": 73
+      "count": 74
     },
     {
       "country": "US",
@@ -200,7 +200,7 @@
       "region": "Iowa",
       "latitude": 41.26194,
       "longitude": -95.86083,
-      "count": 20
+      "count": 21
     },
     {
       "country": "US",
@@ -640,6 +640,22 @@
       "region": "North Holland",
       "latitude": 52.37403,
       "longitude": 4.88969,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "city": "Aspen",
+      "region": "Colorado",
+      "latitude": 39.1911,
+      "longitude": -106.81754,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "city": "Glenview",
+      "region": "Illinois",
+      "latitude": 42.06975,
+      "longitude": -87.78784,
       "count": 1
     }
   ]
