@@ -2,11 +2,11 @@
   "countries": [
     {
       "country": "US",
-      "count": 742
+      "count": 747
     },
     {
       "country": "TW",
-      "count": 131
+      "count": 134
     },
     {
       "country": "SG",
@@ -88,7 +88,7 @@
       "region": "Taiwan",
       "latitude": 25.05306,
       "longitude": 121.52639,
-      "count": 92
+      "count": 93
     },
     {
       "country": "US",
@@ -132,18 +132,18 @@
     },
     {
       "country": "US",
-      "city": "Chicago",
-      "region": "Illinois",
-      "latitude": 41.85003,
-      "longitude": -87.65005,
-      "count": 56
-    },
-    {
-      "country": "US",
       "city": "Boydton",
       "region": "Virginia",
       "latitude": 36.66764,
       "longitude": -78.3875,
+      "count": 57
+    },
+    {
+      "country": "US",
+      "city": "Chicago",
+      "region": "Illinois",
+      "latitude": 41.85003,
+      "longitude": -87.65005,
       "count": 56
     },
     {
@@ -176,7 +176,7 @@
       "region": "Taipei",
       "latitude": 25.01427,
       "longitude": 121.46719,
-      "count": 38
+      "count": 40
     },
     {
       "country": "SG",
@@ -187,19 +187,19 @@
       "count": 28
     },
     {
-      "country": "JP",
-      "city": "Tokyo",
-      "region": "Tokyo",
-      "latitude": 35.6895,
-      "longitude": 139.69171,
-      "count": 21
-    },
-    {
       "country": "US",
       "city": "Council Bluffs",
       "region": "Iowa",
       "latitude": 41.26194,
       "longitude": -95.86083,
+      "count": 23
+    },
+    {
+      "country": "JP",
+      "city": "Tokyo",
+      "region": "Tokyo",
+      "latitude": 35.6895,
+      "longitude": 139.69171,
       "count": 21
     },
     {
@@ -262,9 +262,9 @@
       "country": "US",
       "city": "New York City",
       "region": "New York",
-      "latitude": 40.7611,
-      "longitude": -73.8916,
-      "count": 5
+      "latitude": 40.71427,
+      "longitude": -74.00597,
+      "count": 6
     },
     {
       "country": "US",
@@ -656,6 +656,14 @@
       "region": "Illinois",
       "latitude": 42.06975,
       "longitude": -87.78784,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "city": "Oak Ridge",
+      "region": "Florida",
+      "latitude": 28.47112,
+      "longitude": -81.42452,
       "count": 1
     }
   ]
