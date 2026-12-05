@@ -2,11 +2,11 @@
   "countries": [
     {
       "country": "US",
-      "count": 748
+      "count": 749
     },
     {
       "country": "TW",
-      "count": 134
+      "count": 135
     },
     {
       "country": "SG",
@@ -88,7 +88,7 @@
       "region": "Taiwan",
       "latitude": 25.05306,
       "longitude": 121.52639,
-      "count": 93
+      "count": 94
     },
     {
       "country": "US",
@@ -124,18 +124,18 @@
     },
     {
       "country": "US",
-      "city": "Washington",
-      "region": "Virginia",
-      "latitude": 38.71345,
-      "longitude": -78.15944,
-      "count": 57
-    },
-    {
-      "country": "US",
       "city": "Boydton",
       "region": "Virginia",
       "latitude": 36.66764,
       "longitude": -78.3875,
+      "count": 58
+    },
+    {
+      "country": "US",
+      "city": "Washington",
+      "region": "Virginia",
+      "latitude": 38.71345,
+      "longitude": -78.15944,
       "count": 57
     },
     {
