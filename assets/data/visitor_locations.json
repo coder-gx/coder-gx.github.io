@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 755
+      "count": 758
     },
     {
       "country": "TW",
@@ -120,7 +120,7 @@
       "region": "Arizona",
       "latitude": 33.44838,
       "longitude": -112.07404,
-      "count": 74
+      "count": 75
     },
     {
       "country": "US",
@@ -192,7 +192,7 @@
       "region": "Iowa",
       "latitude": 41.26194,
       "longitude": -95.86083,
-      "count": 23
+      "count": 24
     },
     {
       "country": "JP",
@@ -376,6 +376,14 @@
       "region": "Virginia",
       "latitude": 38.84039,
       "longitude": -77.42888,
+      "count": 2
+    },
+    {
+      "country": "US",
+      "city": "Glenview",
+      "region": "Illinois",
+      "latitude": 42.06975,
+      "longitude": -87.78784,
       "count": 2
     },
     {
@@ -648,14 +656,6 @@
       "region": "Colorado",
       "latitude": 39.1911,
       "longitude": -106.81754,
-      "count": 1
-    },
-    {
-      "country": "US",
-      "city": "Glenview",
-      "region": "Illinois",
-      "latitude": 42.06975,
-      "longitude": -87.78784,
       "count": 1
     },
     {
