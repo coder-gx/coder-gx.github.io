@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 766
+      "count": 769
     },
     {
       "country": "TW",
@@ -22,10 +22,14 @@
     },
     {
       "country": "AU",
-      "count": 6
+      "count": 8
     },
     {
       "country": "GB",
+      "count": 3
+    },
+    {
+      "country": "DE",
       "count": 3
     },
     {
@@ -38,10 +42,6 @@
     },
     {
       "country": "KR",
-      "count": 2
-    },
-    {
-      "country": "DE",
       "count": 2
     },
     {
@@ -66,6 +66,10 @@
     },
     {
       "country": "IE",
+      "count": 1
+    },
+    {
+      "country": "FR",
       "count": 1
     },
     {
@@ -112,7 +116,7 @@
       "region": "Arizona",
       "latitude": 33.44838,
       "longitude": -112.07404,
-      "count": 76
+      "count": 77
     },
     {
       "country": "US",
@@ -251,6 +255,14 @@
       "count": 8
     },
     {
+      "country": "AU",
+      "city": "Sydney",
+      "region": "New South Wales",
+      "latitude": -33.86785,
+      "longitude": 151.20732,
+      "count": 7
+    },
+    {
       "country": "JP",
       "city": "Asagaya-minami",
       "region": "Tokyo",
@@ -272,14 +284,6 @@
       "region": "Texas",
       "latitude": 32.72541,
       "longitude": -97.32085,
-      "count": 5
-    },
-    {
-      "country": "AU",
-      "city": "Sydney",
-      "region": "New South Wales",
-      "latitude": -33.86785,
-      "longitude": 151.20732,
       "count": 5
     },
     {
@@ -315,6 +319,14 @@
       "count": 3
     },
     {
+      "country": "DE",
+      "city": "Frankfurt am Main",
+      "region": "Hesse",
+      "latitude": 50.11552,
+      "longitude": 8.68417,
+      "count": 3
+    },
+    {
       "country": "JP",
       "city": "Monzen-nakachō",
       "region": "Tokyo",
@@ -336,14 +348,6 @@
       "region": "California",
       "latitude": 37.35411,
       "longitude": -121.95524,
-      "count": 2
-    },
-    {
-      "country": "DE",
-      "city": "Frankfurt am Main",
-      "region": "Hesse",
-      "latitude": 50.11552,
-      "longitude": 8.68417,
       "count": 2
     },
     {
@@ -696,6 +700,30 @@
       "region": "New Mexico",
       "latitude": 35.08449,
       "longitude": -106.65114,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "city": "Youngsville",
+      "region": "Louisiana",
+      "latitude": 30.09965,
+      "longitude": -91.99012,
+      "count": 1
+    },
+    {
+      "country": "FR",
+      "city": "Strasbourg",
+      "region": "Grand Est",
+      "latitude": 48.58392,
+      "longitude": 7.74553,
+      "count": 1
+    },
+    {
+      "country": "US",
+      "city": "Irvine",
+      "region": "California",
+      "latitude": 33.6829,
+      "longitude": -117.8298,
       "count": 1
     }
   ]
