@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 769
+      "count": 771
     },
     {
       "country": "TW",
@@ -17,12 +17,12 @@
       "count": 30
     },
     {
-      "country": "HK",
-      "count": 10
+      "country": "AU",
+      "count": 13
     },
     {
-      "country": "AU",
-      "count": 8
+      "country": "HK",
+      "count": 10
     },
     {
       "country": "GB",
@@ -164,7 +164,7 @@
       "region": "Washington",
       "latitude": 47.13014,
       "longitude": -119.27808,
-      "count": 44
+      "count": 46
     },
     {
       "country": "US",
@@ -231,6 +231,14 @@
       "count": 12
     },
     {
+      "country": "AU",
+      "city": "Sydney",
+      "region": "New South Wales",
+      "latitude": -33.86785,
+      "longitude": 151.20732,
+      "count": 12
+    },
+    {
       "country": "US",
       "city": "San Antonio",
       "region": "Texas",
@@ -253,14 +261,6 @@
       "latitude": 45.83986,
       "longitude": -119.70058,
       "count": 8
-    },
-    {
-      "country": "AU",
-      "city": "Sydney",
-      "region": "New South Wales",
-      "latitude": -33.86785,
-      "longitude": 151.20732,
-      "count": 7
     },
     {
       "country": "JP",
