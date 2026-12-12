@@ -81,6 +81,10 @@
       "count": 1
     },
     {
+      "country": "CA",
+      "count": 1
+    },
+    {
       "country": "BR",
       "count": 1
     }
@@ -724,6 +728,14 @@
       "region": "California",
       "latitude": 33.6829,
       "longitude": -117.8298,
+      "count": 1
+    },
+    {
+      "country": "CA",
+      "city": "Toronto",
+      "region": "Ontario",
+      "latitude": 43.65333,
+      "longitude": -79.38389,
       "count": 1
     }
   ]
