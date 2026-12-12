@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 771
+      "count": 773
     },
     {
       "country": "TW",
@@ -152,7 +152,7 @@
       "region": "Illinois",
       "latitude": 41.85003,
       "longitude": -87.65005,
-      "count": 56
+      "count": 57
     },
     {
       "country": "US",
@@ -400,6 +400,14 @@
       "region": "Illinois",
       "latitude": 42.06975,
       "longitude": -87.78784,
+      "count": 2
+    },
+    {
+      "country": "US",
+      "city": "Champaign",
+      "region": "Illinois",
+      "latitude": 40.11642,
+      "longitude": -88.24338,
       "count": 2
     },
     {
@@ -688,14 +696,6 @@
       "region": "California",
       "latitude": 34.06251,
       "longitude": -118.12285,
-      "count": 1
-    },
-    {
-      "country": "US",
-      "city": "Champaign",
-      "region": "Illinois",
-      "latitude": 40.11642,
-      "longitude": -88.24338,
       "count": 1
     },
     {
