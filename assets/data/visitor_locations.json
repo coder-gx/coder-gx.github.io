@@ -2,11 +2,11 @@
   "countries": [
     {
       "country": "US",
-      "count": 773
+      "count": 774
     },
     {
       "country": "TW",
-      "count": 135
+      "count": 137
     },
     {
       "country": "SG",
@@ -168,7 +168,15 @@
       "region": "Washington",
       "latitude": 47.13014,
       "longitude": -119.27808,
-      "count": 46
+      "count": 47
+    },
+    {
+      "country": "TW",
+      "city": "Banqiao",
+      "region": "Taipei",
+      "latitude": 25.01427,
+      "longitude": 121.46719,
+      "count": 42
     },
     {
       "country": "US",
@@ -177,14 +185,6 @@
       "latitude": 41.13998,
       "longitude": -104.82025,
       "count": 41
-    },
-    {
-      "country": "TW",
-      "city": "Banqiao",
-      "region": "Taipei",
-      "latitude": 25.01427,
-      "longitude": 121.46719,
-      "count": 40
     },
     {
       "country": "SG",
