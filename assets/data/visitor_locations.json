@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 774
+      "count": 777
     },
     {
       "country": "TW",
@@ -10,7 +10,7 @@
     },
     {
       "country": "SG",
-      "count": 39
+      "count": 40
     },
     {
       "country": "JP",
@@ -156,18 +156,18 @@
     },
     {
       "country": "US",
-      "city": "Seattle",
-      "region": "Washington",
-      "latitude": 47.60621,
-      "longitude": -122.33207,
-      "count": 47
-    },
-    {
-      "country": "US",
       "city": "Moses Lake",
       "region": "Washington",
       "latitude": 47.13014,
       "longitude": -119.27808,
+      "count": 48
+    },
+    {
+      "country": "US",
+      "city": "Seattle",
+      "region": "Washington",
+      "latitude": 47.60621,
+      "longitude": -122.33207,
       "count": 47
     },
     {
@@ -192,7 +192,7 @@
       "region": "",
       "latitude": 1.28967,
       "longitude": 103.85007,
-      "count": 32
+      "count": 33
     },
     {
       "country": "US",
@@ -251,6 +251,14 @@
       "count": 10
     },
     {
+      "country": "US",
+      "city": "New York City",
+      "region": "New York",
+      "latitude": 40.71427,
+      "longitude": -74.00597,
+      "count": 8
+    },
+    {
       "country": "HK",
       "city": "Hong Kong",
       "region": "",
@@ -272,14 +280,6 @@
       "region": "Tokyo",
       "latitude": 35.6769,
       "longitude": 139.652,
-      "count": 6
-    },
-    {
-      "country": "US",
-      "city": "New York City",
-      "region": "New York",
-      "latitude": 40.71427,
-      "longitude": -74.00597,
       "count": 6
     },
     {
