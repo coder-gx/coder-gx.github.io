@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 778
+      "count": 779
     },
     {
       "country": "TW",
@@ -45,6 +45,10 @@
       "count": 2
     },
     {
+      "country": "CO",
+      "count": 2
+    },
+    {
       "country": "CL",
       "count": 2
     },
@@ -74,10 +78,6 @@
     },
     {
       "country": "ES",
-      "count": 1
-    },
-    {
-      "country": "CO",
       "count": 1
     },
     {
@@ -140,18 +140,18 @@
     },
     {
       "country": "US",
-      "city": "Washington",
-      "region": "Virginia",
-      "latitude": 38.71345,
-      "longitude": -78.15944,
-      "count": 57
-    },
-    {
-      "country": "US",
       "city": "Chicago",
       "region": "Illinois",
       "latitude": 41.85003,
       "longitude": -87.65005,
+      "count": 58
+    },
+    {
+      "country": "US",
+      "city": "Washington",
+      "region": "Virginia",
+      "latitude": 38.71345,
+      "longitude": -78.15944,
       "count": 57
     },
     {
@@ -736,6 +736,14 @@
       "region": "Ontario",
       "latitude": 43.65333,
       "longitude": -79.38389,
+      "count": 1
+    },
+    {
+      "country": "CO",
+      "city": "Supía",
+      "region": "Caldas Department",
+      "latitude": 5.45182,
+      "longitude": -75.65107,
       "count": 1
     }
   ]
