@@ -2,11 +2,11 @@
   "countries": [
     {
       "country": "US",
-      "count": 784
+      "count": 785
     },
     {
       "country": "TW",
-      "count": 139
+      "count": 140
     },
     {
       "country": "SG",
@@ -112,7 +112,7 @@
       "region": "Iowa",
       "latitude": 41.60054,
       "longitude": -93.60911,
-      "count": 82
+      "count": 83
     },
     {
       "country": "US",
@@ -176,7 +176,7 @@
       "region": "Taipei",
       "latitude": 25.01427,
       "longitude": 121.46719,
-      "count": 43
+      "count": 44
     },
     {
       "country": "US",
