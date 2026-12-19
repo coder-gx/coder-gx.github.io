@@ -2,11 +2,11 @@
   "countries": [
     {
       "country": "US",
-      "count": 795
+      "count": 797
     },
     {
       "country": "TW",
-      "count": 140
+      "count": 141
     },
     {
       "country": "SG",
@@ -160,7 +160,7 @@
       "region": "Washington",
       "latitude": 47.13014,
       "longitude": -119.27808,
-      "count": 48
+      "count": 49
     },
     {
       "country": "US",
@@ -176,7 +176,7 @@
       "region": "Taipei",
       "latitude": 25.01427,
       "longitude": 121.46719,
-      "count": 44
+      "count": 45
     },
     {
       "country": "US",
@@ -323,6 +323,14 @@
       "count": 3
     },
     {
+      "country": "US",
+      "city": "Santa Clara",
+      "region": "California",
+      "latitude": 37.35411,
+      "longitude": -121.95524,
+      "count": 3
+    },
+    {
       "country": "DE",
       "city": "Frankfurt am Main",
       "region": "Hesse",
@@ -344,14 +352,6 @@
       "region": "New Jersey",
       "latitude": 40.73566,
       "longitude": -74.17237,
-      "count": 2
-    },
-    {
-      "country": "US",
-      "city": "Santa Clara",
-      "region": "California",
-      "latitude": 37.35411,
-      "longitude": -121.95524,
       "count": 2
     },
     {
