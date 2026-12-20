@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 802
+      "count": 803
     },
     {
       "country": "TW",
@@ -252,6 +252,14 @@
     },
     {
       "country": "US",
+      "city": "Boardman",
+      "region": "Oregon",
+      "latitude": 45.83986,
+      "longitude": -119.70058,
+      "count": 9
+    },
+    {
+      "country": "US",
       "city": "New York City",
       "region": "New York",
       "latitude": 40.71427,
@@ -264,14 +272,6 @@
       "region": "",
       "latitude": 22.27832,
       "longitude": 114.17469,
-      "count": 8
-    },
-    {
-      "country": "US",
-      "city": "Boardman",
-      "region": "Oregon",
-      "latitude": 45.83986,
-      "longitude": -119.70058,
       "count": 8
     },
     {
