@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 799
+      "count": 800
     },
     {
       "country": "TW",
@@ -160,7 +160,7 @@
       "region": "Washington",
       "latitude": 47.13014,
       "longitude": -119.27808,
-      "count": 49
+      "count": 50
     },
     {
       "country": "US",
