@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 806
+      "count": 807
     },
     {
       "country": "TW",
@@ -37,6 +37,10 @@
       "count": 3
     },
     {
+      "country": "NL",
+      "count": 2
+    },
+    {
       "country": "MX",
       "count": 2
     },
@@ -54,10 +58,6 @@
     },
     {
       "country": "RU",
-      "count": 1
-    },
-    {
-      "country": "NL",
       "count": 1
     },
     {
@@ -100,18 +100,18 @@
     },
     {
       "country": "US",
-      "city": "San Jose",
-      "region": "California",
-      "latitude": 37.33939,
-      "longitude": -121.89496,
-      "count": 88
-    },
-    {
-      "country": "US",
       "city": "Des Moines",
       "region": "Iowa",
       "latitude": 41.60054,
       "longitude": -93.60911,
+      "count": 89
+    },
+    {
+      "country": "US",
+      "city": "San Jose",
+      "region": "California",
+      "latitude": 37.33939,
+      "longitude": -121.89496,
       "count": 88
     },
     {
@@ -395,6 +395,14 @@
       "count": 2
     },
     {
+      "country": "NL",
+      "city": "Amsterdam",
+      "region": "North Holland",
+      "latitude": 52.37403,
+      "longitude": 4.88969,
+      "count": 2
+    },
+    {
       "country": "US",
       "city": "Glenview",
       "region": "Illinois",
@@ -664,14 +672,6 @@
       "region": "Bogota D.C.",
       "latitude": 4.60971,
       "longitude": -74.08175,
-      "count": 1
-    },
-    {
-      "country": "NL",
-      "city": "Amsterdam",
-      "region": "North Holland",
-      "latitude": 52.37403,
-      "longitude": 4.88969,
       "count": 1
     },
     {
