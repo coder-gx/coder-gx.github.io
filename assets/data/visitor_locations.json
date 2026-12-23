@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 808
+      "count": 809
     },
     {
       "country": "TW",
@@ -235,20 +235,20 @@
       "count": 12
     },
     {
+      "country": "US",
+      "city": "San Antonio",
+      "region": "Texas",
+      "latitude": 29.42412,
+      "longitude": -98.49363,
+      "count": 12
+    },
+    {
       "country": "AU",
       "city": "Sydney",
       "region": "New South Wales",
       "latitude": -33.86785,
       "longitude": 151.20732,
       "count": 12
-    },
-    {
-      "country": "US",
-      "city": "San Antonio",
-      "region": "Texas",
-      "latitude": 29.42412,
-      "longitude": -98.49363,
-      "count": 11
     },
     {
       "country": "US",
