@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 809
+      "count": 810
     },
     {
       "country": "TW",
@@ -104,7 +104,7 @@
       "region": "Iowa",
       "latitude": 41.60054,
       "longitude": -93.60911,
-      "count": 90
+      "count": 91
     },
     {
       "country": "US",
