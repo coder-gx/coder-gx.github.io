@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 810
+      "count": 811
     },
     {
       "country": "TW",
@@ -228,18 +228,18 @@
     },
     {
       "country": "US",
-      "city": "Ashburn",
-      "region": "Virginia",
-      "latitude": 39.04372,
-      "longitude": -77.48749,
-      "count": 12
-    },
-    {
-      "country": "US",
       "city": "San Antonio",
       "region": "Texas",
       "latitude": 29.42412,
       "longitude": -98.49363,
+      "count": 13
+    },
+    {
+      "country": "US",
+      "city": "Ashburn",
+      "region": "Virginia",
+      "latitude": 39.04372,
+      "longitude": -77.48749,
       "count": 12
     },
     {
