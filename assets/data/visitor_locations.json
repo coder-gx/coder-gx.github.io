@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 811
+      "count": 812
     },
     {
       "country": "TW",
@@ -120,7 +120,7 @@
       "region": "Arizona",
       "latitude": 33.44838,
       "longitude": -112.07404,
-      "count": 78
+      "count": 79
     },
     {
       "country": "US",
