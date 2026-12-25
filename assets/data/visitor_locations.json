@@ -2,11 +2,11 @@
   "countries": [
     {
       "country": "US",
-      "count": 818
+      "count": 819
     },
     {
       "country": "TW",
-      "count": 141
+      "count": 143
     },
     {
       "country": "SG",
@@ -96,7 +96,7 @@
       "region": "Taiwan",
       "latitude": 25.05306,
       "longitude": 121.52639,
-      "count": 95
+      "count": 97
     },
     {
       "country": "US",
@@ -232,7 +232,7 @@
       "region": "Texas",
       "latitude": 29.42412,
       "longitude": -98.49363,
-      "count": 13
+      "count": 14
     },
     {
       "country": "US",
