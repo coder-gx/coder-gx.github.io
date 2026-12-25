@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 819
+      "count": 820
     },
     {
       "country": "TW",
@@ -184,7 +184,7 @@
       "region": "Wyoming",
       "latitude": 41.13998,
       "longitude": -104.82025,
-      "count": 41
+      "count": 42
     },
     {
       "country": "SG",
