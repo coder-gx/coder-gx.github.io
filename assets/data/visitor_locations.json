@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 822
+      "count": 827
     },
     {
       "country": "TW",
@@ -200,7 +200,7 @@
       "region": "California",
       "latitude": 34.05223,
       "longitude": -118.24368,
-      "count": 27
+      "count": 31
     },
     {
       "country": "US",
@@ -256,7 +256,7 @@
       "region": "Oregon",
       "latitude": 45.83986,
       "longitude": -119.70058,
-      "count": 9
+      "count": 10
     },
     {
       "country": "US",
