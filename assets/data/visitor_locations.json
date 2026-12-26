@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 820
+      "count": 821
     },
     {
       "country": "TW",
@@ -10,7 +10,7 @@
     },
     {
       "country": "SG",
-      "count": 41
+      "count": 42
     },
     {
       "country": "JP",
@@ -104,7 +104,7 @@
       "region": "Iowa",
       "latitude": 41.60054,
       "longitude": -93.60911,
-      "count": 91
+      "count": 92
     },
     {
       "country": "US",
@@ -190,9 +190,9 @@
       "country": "SG",
       "city": "Singapore",
       "region": "",
-      "latitude": 1.3769,
-      "longitude": 103.7651,
-      "count": 34
+      "latitude": 1.28967,
+      "longitude": 103.85007,
+      "count": 35
     },
     {
       "country": "US",
