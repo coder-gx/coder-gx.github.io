@@ -2,11 +2,11 @@
   "countries": [
     {
       "country": "US",
-      "count": 831
+      "count": 832
     },
     {
       "country": "TW",
-      "count": 143
+      "count": 144
     },
     {
       "country": "SG",
@@ -104,7 +104,7 @@
       "region": "Iowa",
       "latitude": 41.60054,
       "longitude": -93.60911,
-      "count": 92
+      "count": 93
     },
     {
       "country": "US",
@@ -752,6 +752,14 @@
       "region": "Caldas Department",
       "latitude": 5.45182,
       "longitude": -75.65107,
+      "count": 1
+    },
+    {
+      "country": "TW",
+      "city": "Shulin",
+      "region": "Taipei",
+      "latitude": 24.99085,
+      "longitude": 121.42199,
       "count": 1
     }
   ]
