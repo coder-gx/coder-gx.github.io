@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 833
+      "count": 834
     },
     {
       "country": "TW",
@@ -142,9 +142,9 @@
       "country": "US",
       "city": "Chicago",
       "region": "Illinois",
-      "latitude": 41.849,
-      "longitude": -87.7157,
-      "count": 61
+      "latitude": 41.85003,
+      "longitude": -87.65005,
+      "count": 62
     },
     {
       "country": "US",
