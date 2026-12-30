@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 836
+      "count": 837
     },
     {
       "country": "TW",
@@ -57,6 +57,10 @@
       "count": 2
     },
     {
+      "country": "BR",
+      "count": 2
+    },
+    {
       "country": "RU",
       "count": 1
     },
@@ -82,10 +86,6 @@
     },
     {
       "country": "CA",
-      "count": 1
-    },
-    {
-      "country": "BR",
       "count": 1
     }
   ],
@@ -243,20 +243,20 @@
       "count": 12
     },
     {
+      "country": "US",
+      "city": "Boardman",
+      "region": "Oregon",
+      "latitude": 45.83986,
+      "longitude": -119.70058,
+      "count": 12
+    },
+    {
       "country": "AU",
       "city": "Sydney",
       "region": "New South Wales",
       "latitude": -33.86785,
       "longitude": 151.20732,
       "count": 12
-    },
-    {
-      "country": "US",
-      "city": "Boardman",
-      "region": "Oregon",
-      "latitude": 45.83986,
-      "longitude": -119.70058,
-      "count": 11
     },
     {
       "country": "US",
@@ -760,6 +760,14 @@
       "region": "Taipei",
       "latitude": 24.99085,
       "longitude": 121.42199,
+      "count": 1
+    },
+    {
+      "country": "BR",
+      "city": "Soledade",
+      "region": "Rio Grande do Sul",
+      "latitude": -28.81833,
+      "longitude": -52.51028,
       "count": 1
     }
   ]
