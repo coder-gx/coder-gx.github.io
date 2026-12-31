@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 839
+      "count": 840
     },
     {
       "country": "TW",
@@ -284,19 +284,19 @@
     },
     {
       "country": "US",
+      "city": "Atlanta",
+      "region": "Georgia",
+      "latitude": 33.749,
+      "longitude": -84.38798,
+      "count": 5
+    },
+    {
+      "country": "US",
       "city": "Fort Worth",
       "region": "Texas",
       "latitude": 32.72541,
       "longitude": -97.32085,
       "count": 5
-    },
-    {
-      "country": "US",
-      "city": "Atlanta",
-      "region": "Georgia",
-      "latitude": 33.749,
-      "longitude": -84.38798,
-      "count": 4
     },
     {
       "country": "SG",
