@@ -2,7 +2,7 @@
   "countries": [
     {
       "country": "US",
-      "count": 843
+      "count": 844
     },
     {
       "country": "TW",
@@ -144,7 +144,7 @@
       "region": "Illinois",
       "latitude": 41.85003,
       "longitude": -87.65005,
-      "count": 62
+      "count": 63
     },
     {
       "country": "US",
